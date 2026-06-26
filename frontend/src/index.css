@@ -1,0 +1,23 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #080b12;
+  color: #cbd5e1;
+  min-height: 100vh;
+}
+
+:root {
+  --queued:     #64748b;
+  --processing: #f59e0b;
+  --committed:  #22c55e;
+  --failed:     #ef4444;
+  --surface:    #0f1520;
+  --border:     #1e2d40;
+  --accent:     #3b82f6;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
